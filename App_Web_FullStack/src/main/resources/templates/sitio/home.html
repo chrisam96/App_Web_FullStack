@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="es_MX" xmlns:th="http://www.thymeleaf.org">
+<head>
+	<meta charset="UTF-8">
+	<title>Home</title>
+	
+	<!-- Bootstrap - CSS - v5.3.3 -->
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+	<!-- Bootstrap - JS - v5.3.3 -->
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+	
+	<!-- jQuery library -->
+	<!-- script src="jquery-3.7.1.js"></script> -->
+	<!-- <script src="./jquery-3.7.1.js"></script> -->
+	<!-- <script src="js/jquery-3.7.1.js"></script> -->
+	<!-- <script src="/Prueba_Tecnica_-_AdeA_Mexico/src/main/resources/templates/js/jquery-3.7.1.js"></script> -->
+	<!-- <script src="D:/ec1lipse-workspace/Prueba-Tecnica-AdeA-Mexico/Prueba_Tecnica_-_AdeA_Mexico/src/main/resources/templates/js/jquery-3.7.1.js"></script> -->	
+	
+	<!-- JQuery 3.7.1-->
+	<script src="https://code.jquery.com/jquery-3.7.1.js" integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+
+	<!-- Bootstrap - JS - v5.3.3 -->
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+	
+	<link rel="icon" type="image/png" href="../asset/Aqua KonoSuba Anime S3 - cara.jpg"/>
+</head>
+<body>
+	<div id="div-Msj-Home" class="text-center">
+	</div>
+
+	<!-- VENTANA EMERGEMNTE - MODAL - MENSAKE GENERICO -->
+	<div id="modal-Home-Msj" class="modal" >
+		<div class="modal-dialog modal-dialog-scrollable">
+			<div class="modal-content">
+
+				<!-- Header -->
+				<div class="modal-header text-start">
+
+					<!-- "btn-close": Dibuja un botón de cierre en la esquina superior derecha
+						"data-bs-dismiss:  modal" habilita la función del botón cerrar al Modal 
+						"class=modal-title": Es el titulo del modal
+					-->
+					<h4 id="modal-Home-header" class="modal-title"></h4>
+					<button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+				</div>
+
+				<!-- Body -->
+				<div id="modal-Home-body" class="modal-body">
+					
+				</div>
+
+				<!-- Footer -->
+				<div id="modal-Home-footer" class="modal-footer">
+					<button type="button" class="btn btn-danger" data-bs-dismiss="modal">Cerrar</button>
+				</div>
+
+			</div>
+		</div>
+	</div>
+
+	<br> 
+	<h2>
+		<div class="text-center">
+			Bienvenido al panel del control de usuarios
+		</div>
+	</h2>
+	<br>
+	<div>
+		<form action="" class="bg-light p-5">
+			<div class="text-center">
+				<h3>
+					<label>¿Qué desea hacer?</label>
+				</h3>
+			</div>			
+			&nbsp;				
+			<h5 class="text-center">
+				<a href="/login.html" class="text-center">Regresar al Login</a>
+			</h5>
+			&nbsp;<br>
+			&nbsp;<br>
+
+			<div class="row">
+				<div class="col-1"></div>
+
+				<div class="col-5">
+					<label class="form-label">  
+						<h5>GESTION DE USUARIOS</h5>						
+					</label> 
+					<label class="form-label">
+						A tráves de un formulario permite las Altas, Bajas y Modificaciones de los registros de un usuario.
+					</label>
+					<br>
+				</div>
+
+				<div class="col-5">
+					<label> 
+						<h5>TABLERO DE USUARIOS</h5>
+					</label> 
+					<label>
+						Vista del tablero de los registros por estatus de usuario y filtros de búsqueda. 
+					</label>
+				</div>
+
+				<div class="col-1"></div>
+			</div>
+			
+			<br>
+			
+			<div class="row">
+				<div class="col-1"></div>
+
+				<div class="col-5">
+					<button id="btn-gestion" type="button" class="btn btn-success mx-auto">
+						Ir a Gestión de Usuarios
+					</button>
+					<br>
+				</div>
+
+				<div class="col-5">
+					<button id="btn-tablero" type="button" class="btn btn-primary mx-auto" >
+						Ir al Tablero de Usuarios
+					</button>
+					<br>
+				</div>
+
+				<div class="col-1"></div>
+			</div>
+			
+			<br>
+		</form>
+	</div>
+	
+	<!-- SCRIPT NECESARIOS PARA CUANDO SE CARGA LA PÁGINA -->
+	<script type="text/javascript">
+		//Variables con info de la URL
+		var urlObject = {};
+		//Variables con info de la URL						
+		urlObject.protocolo = window.location.protocol;// "http:" o "https:"
+		urlObject.host = window.location.host;// Nombre del Host + Puerto
+		urlObject.hostname = window.location.hostname;// Nombre del Host (ej. www.ejemplo.com)
+		urlObject.direccionWeb = urlObject.protocolo + "//" + urlObject.host; //Direccion Web Real del Back (Sin necesidad de cambiar los puertos)
+		urlObject.direccionBackSinPuerto = urlObject.protocolo + "//" + urlObject.hostname;// Direccion Web del Back (Protocolo + Host)
+		//urlObject.direccionWeb = urlObject.direccionBackSinPuerto + ":10000";
+		//var authorization = null;
+
+		$(document).ready(async function(){
+			var usuario = JSON.parse(localStorage.getItem('usuario'));
+			//var authorization = JSON.parse(localStorage.getItem('authorization'));
+			var authorization = localStorage.getItem('authorization');
+			console.log("datos del login: ", usuario);
+			console.log("datos del token: ", authorization);
+			await tokenTest(authorization);
+			/*
+			if(usuario != undefined){				
+				$('#div-Msj-Home').text("Bienvenido, " + usuario.nombre);
+			}
+			*/			
+		});
+
+		//METODOS
+		async function tokenTest(token){
+			//token = "Bearer C";
+			console.log("token is: " + token);
+			await $.ajax({
+				type: "POST",
+				contentType: 'application/json; charset=utf-8', // Especifica el tipo de contenido como JSON
+				dataType: "json",//"text",	//Especifica qcual es el tipo de Data que se espera recibir del Backend				
+				url: urlObject.direccionWeb + "/token", //url,
+				headers: {
+					//'authorization': authorization
+					'authorization': token,
+					'urlDestino' : this.url
+				},
+				//------Convierte un objeto JSON a un objeto JavaScript
+				//data: JSON.parse(usuarioCredenciales),
+				
+				//------jQuery convertirá este objeto a una cadena de consulta (o sea, lo serializará)
+				//data: usuarioCredenciales, 
+				
+				//------Convierte el objeto a una cadena JSON
+				data: JSON.stringify({"authorization" : token}),  
+				success: function (data, status, xhrData) {
+					console.log("success");
+					console.log("data:\n", data); // Accede al cuerpo de la respuesta
+					console.log("status: " , status);					
+					console.log("headers: \n", xhrData.getAllResponseHeaders());
+					
+			        if (xhrData.status === 200) {
+			        	
+						console.log("Entro y regreso del back");
+			        	/* ALMACEN DE DATOS ENTRE DIFERENTES PAGINAS
+						- localStorage: Es persistente entre sesiones del navegador, lo que significa que la 
+						información del usuario se mantendrá incluso después de cerrar y volver a abrir el navegador. 
+						- sessionStorage: Se usa si se prefiere que la información del usuario se borre después 
+						de cerrar el navegador.
+
+						NOTA: localStorage.setItem('clave', valor);*/
+			        	
+						// Almacena la información del usuario en localStorage
+						sessionStorage.setItem('usuario', JSON.stringify(data));
+			        } else {
+						console.log("data", data, "\n xhrData:", xhrData);
+			            // Usuario no encontrado, muestra mensaje de error
+			            alert("Usuario no encontrado");
+			        }
+				},
+				error: function (xhrData, status, error) {
+					console.log("error()");					
+					console.log("headers: \n" + xhrData.getAllResponseHeaders());
+					console.log("status: " + status);
+					console.log("HTTP Status: " + xhrData.status);// Accede al estado HTTP de la respuesta
+					// Usuario no encontrado, muestra mensaje de error
+			        //alert("Error al ejecutar petición", error);					
+					let redirect = xhrData.getResponseHeader("location");
+					console.log("redirect: " + redirect);
+					if(redirect != null){
+						window.location.href = redirect;
+						return;
+					}			
+					
+					switch(xhrData.status){
+					case 401:
+						redirect = "/errores/sinAutorizacion.html";
+						titleErrorMsj = 'Token caducado';
+						bodyErrorMsj = 'Ya no tienes permisos para usar el sitio';
+						break;
+					case 403:
+						redirect = "/errores/sinPermisos.html";
+						titleErrorMsj = 'Sin permisos';
+						bodyErrorMsj = 'No cuenta con permisos para visitar el sitio';
+						break;
+					case 404:
+						redirect = "/errores/paginaNoEncontrada.html";
+						titleErrorMsj = 'Pagina desconocida';
+						bodyErrorMsj = 'El sitio no existe';
+						break;
+					case 405:
+						redirect = "/errores/excepBackMetodoNoSoportado.html";
+						titleErrorMsj = 'Operacion no soportada';
+						bodyErrorMsj = 'Hay una operacion del navegador hacia al backend que no es posible ejecutar'
+							+'<br>Posiblemente sea diferente de GET y HEAD.';
+						break;
+					case 500:
+					default:
+						redirect = "/errores/error.html";
+						titleErrorMsj = 'Token caducado';
+						bodyErrorMsj = 'Ya no tienes permisos para usar el sitio';
+						break;
+					};
+					
+					msjGenerico(titleErrorMsj, bodyErrorMsj, xhrData);
+					/*
+					// redirección a las págas de error
+					window.location.href = redirect;
+					*/
+					return;
+				}
+			});
+		}
+
+		//FORMULARIO
+		$("#btn-gestion").click(function() {
+			//Se redirige a Gestion de Usuarios
+			window.location.href = "/sitio/gestion-usuarios.html"
+			
+		});
+
+		$("#btn-tablero").click(function() {
+			//Se redirige a Tablero de Usuarios		
+			
+			//Con JavaSCript Vanilla
+			//window.location.href = "/sitio/tablero"	
+
+			//Con JQuery
+			$(location).attr("href", "/sitio/tablero.html");
+		});
+
+		/* Func:
+			Despliega un mensaje Modal
+		Param:
+		- titulo: String => Titulo de la ventana Modal
+		- msj: String => Mensaje de la ventana Modal
+		*/
+		function msjGenerico(titulo, msj, xhrData){
+			//Editando el Modal			
+			$("#modal-Home-Msj .modal-title").html(titulo);
+			$("#modal-Home-body").html(msj);
+
+			//Mostrar el mensaje
+			$("#modal-Home-Msj").modal("show");
+			
+			if(xhrData != null){
+				let redirect = '';
+				switch(xhrData.status){
+					case 401:
+						redirect = "/errores/sinAutorizacion.html";
+						titleErrorMsj = 'Token caducado';
+						bodyErrorMsj = 'Ya no tienes permisos para usar el sitio';
+						break;
+					case 403:
+						redirect = "/errores/sinPermisos.html";
+						titleErrorMsj = 'Sin permisos';
+						bodyErrorMsj = 'No cuenta con permisos para visitar el sitio';
+						break;
+					case 404:
+						redirect = "/errores/paginaNoEncontrada.html";
+						titleErrorMsj = 'Pagina desconocida';
+						bodyErrorMsj = 'El sitio no existe';
+						break;
+					case 405:
+						redirect = "/errores/excepBackMetodoNoSoportado.html";
+						titleErrorMsj = 'Operacion no soportada';
+						bodyErrorMsj = 'Hay una operacion del navegador hacia al backend que no es posible ejecutar'
+							+'<br>Posiblemente sea diferente de GET y HEAD.';
+						break;
+					case 500:
+					default:
+						redirect = "/errores/error.html";
+						titleErrorMsj = 'Token caducado';
+						bodyErrorMsj = 'Ya no tienes permisos para usar el sitio';
+						break;
+					};
+			
+				$("#modal-Home-Msj")
+					.one('hidden.bs.modal', function () {
+						// redirección a las págas de error
+						window.location.href = redirect;						
+				});													
+			}
+		}
+	</script>
+</body>
+</html>
