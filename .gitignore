@@ -6,24 +6,8 @@
 *sonarlint*
 /Prueba_Tecnica_-_AdeA_Mexico/
 Ejecutable/README.pdf
-
-# /Prueba_Tecnica_-_AdeA_Mexico/
-/Prueba_Tecnica_-_AdeA_Mexico/HELP.md
-/Prueba_Tecnica_-_AdeA_Mexico/target/classes/
-/Prueba_Tecnica_-_AdeA_Mexico/target/generated-sources/
-/Prueba_Tecnica_-_AdeA_Mexico/target/generated-test-sources/
-/Prueba_Tecnica_-_AdeA_Mexico/target/maven-archiver/
-/Prueba_Tecnica_-_AdeA_Mexico/target/maven-status/
-/Prueba_Tecnica_-_AdeA_Mexico/target/test-classes/
-/Prueba_Tecnica_-_AdeA_Mexico/src/test/
-/Prueba_Tecnica_-_AdeA_Mexico/src/main/java/META-INF/persistence.xml_respaldo
-/Prueba_Tecnica_-_AdeA_Mexico/src/main/resources/static/__home.html
-/Prueba_Tecnica_-_AdeA_Mexico/src/main/resources/static/__index_prb.html
-/Prueba_Tecnica_-_AdeA_Mexico/src/main/resources/static/__login2.html
-/Prueba_Tecnica_-_AdeA_Mexico/src/main/resources/static/_errores_/
-/Prueba_Tecnica_-_AdeA_Mexico/src/main/java/csam/pruebatecnica/adea/controller/PagsErrorController.java
-/Prueba_Tecnica_-_AdeA_Mexico/src/main/java/csam/pruebatecnica/adea/error/ResilienciaPaginas.java
-/Prueba_Tecnica_-_AdeA_Mexico/app/**
+Ejecutable/README.md
+App_Web_FullStack/imgs_readme/**
 
 # /App_Web_FullStack/
 /App_Web_FullStack/.gitignore

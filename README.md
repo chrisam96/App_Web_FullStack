@@ -79,34 +79,34 @@ Yo, Christian Agüeros
 ## Pantallas
 
 ### Pantalla de Bienvenida
-![alt text](Ejecutable/image-11.png)
+![alt text](App_Web_FullStack/imgs_readme/image-11.png)
 
 ### Home
-![alt text](Ejecutable/image-12.png)
+![alt text](App_Web_FullStack/imgs_readme/image-12.png)
 
 ### Tablero de Usuarios
 
-![alt text](Ejecutable/image-13.png)
-![alt text](Ejecutable/image-14.png)
+![alt text](App_Web_FullStack/imgs_readme/image-13.png)
+![alt text](App_Web_FullStack/imgs_readme/image-14.png)
 
 ### Gestion de usuarios (separado por funciones)
-![sc_gestor_registrar](Ejecutable/image-3.png)
+![sc_gestor_registrar](App_Web_FullStack/imgs_readme/image-3.png)
 &nbsp;
-![sc_gestor_modificar](Ejecutable/image-4.png)
+![sc_gestor_modificar](App_Web_FullStack/imgs_readme/image-4.png)
 &nbsp;
-![sc__gestor_eliminar](Ejecutable/image-5.png)
+![sc__gestor_eliminar](App_Web_FullStack/imgs_readme/image-5.png)
 
 ### Pantalla de error: 401 - Sin autorzación
-![sc_error_401](Ejecutable/image-6.png)
+![sc_error_401](App_Web_FullStack/imgs_readme/image-6.png)
 
 ### Pantalla de error: 403 - Sin permisos
-![sc_error_403](Ejecutable/image-7.png)
+![sc_error_403](App_Web_FullStack/imgs_readme/image-7.png)
 
 ### Pantalla de error: 404 - Página no encontrada
-![sc_error_404](Ejecutable/image-8.png)
+![sc_error_404](App_Web_FullStack/imgs_readme/image-8.png)
 
 ### Pantalla de error: 405 - Método HTTP No soportada
-![sc_error_405](Ejecutable/image-9.png)
+![sc_error_405](App_Web_FullStack/imgs_readme/image-9.png)
 
 ### Pantalla de error: 500 - Error del Servidor (Error génerico)
-![sc_error_500](Ejecutable/image-10.png)
+![sc_error_500](App_Web_FullStack/imgs_readme/image-10.png)
