@@ -1,6 +1,5 @@
 package csam.appweb.fullstack.seguridad.jwt;
 
-import java.time.Duration;
 import java.time.Instant;
 import java.time.ZoneId;
 import java.time.ZonedDateTime;
@@ -121,8 +120,8 @@ public class JWTUtil {
 			//Claims personalizados con Map
 			.addClaims(mapOfClaims)
 			
-			//.signWith(Key, SignatureAlgorithm)
-				//Keys.hmacShaKeyFor: Generador de una SecretKey usando un algoritmo HMAC-SHA y basandose en un array de byte.
+			//.signWith(Key, SignatureAlgorithm)				
+				//Keys.hmacShaKeyFor: Crea una SecretKey para usarse con un algoritmo HMAC-SHA basandose en un array de bytes de una Key especifica.
 				//SignatureAlgorithm: Algoritmo usado para cifrar
 			.signWith(Keys.hmacShaKeyFor(SECRET_KEY.getBytes()), SignatureAlgorithm.HS256)
 			

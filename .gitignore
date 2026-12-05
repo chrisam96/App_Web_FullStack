@@ -36,16 +36,23 @@
 /App_Web_FullStack/target/test-classes/
 /App_Web_FullStack/target/backend-usuario-1.jar.original
 /App_Web_FullStack/src/test/
-/App_Web_FullStack/src/main/java/META-INF/persistence.xml_respaldo
+/App_Web_FullStack/src/main/resources/db/.gitignore
 /App_Web_FullStack/src/main/resources/static/__home.html
 /App_Web_FullStack/src/main/resources/static/__index_prb.html
 /App_Web_FullStack/src/main/resources/static/__login2.html
 /App_Web_FullStack/src/main/resources/static/_errores_/
-/App_Web_FullStack/src/main/java/csam/appweb/fullstack/controller/PagsErrorController.java
-/App_Web_FullStack/src/main/java/csam/appweb/fullstack/error/ResilienciaPaginas.java
-/App_Web_FullStack/src/main/java/csam/appweb/fullstack/model/Usuario_respaldo_java
 /App_Web_FullStack/src/main/resources/static/jquery-3.7.1.js
-/App_Web_FullStack/src/main/resources/db/.gitignore
+/App_Web_FullStack/src/main/java/META-INF/persistence.xml_respaldo
+/App_Web_FullStack/src/main/java/csam/appweb/fullstack/model/Usuario_respaldo_java
+
+# Clases sin usar
+App_Web_FullStack/src/main/java/csam/appweb/fullstack/controller/PagsErrorController.java
+/App_Web_FullStack/src/main/java/csam/appweb/fullstack/error/ResilienciaPaginas.java
+App_Web_FullStack/src/main/java/csam/appweb/fullstack/configuration/JWTFilterRegistrationBean.java
+App_Web_FullStack/src/main/java/csam/appweb/fullstack/error/ControllerErrores.java
+
+
+#/App_Web_FullStack/src/main/java/csam/appweb/fullstack/seguridad/configuracion
 
 ### STS ###
 .apt_generated
