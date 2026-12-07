@@ -1,7 +1,3 @@
-/mvnw text eol=crlf
-*.cmd text eol=crlf
-
-
 # ==========================================
 # GITHUB LINGUIST CONFIGURATION
 # ==========================================
@@ -44,6 +40,7 @@ App_Web_FullStack/imgs_readme/* linguist-documentation
 *.java linguist-detectable=true
 *.sql linguist-detectable=true
 *.env linguist-detectable=true
+*.html linguist-detectable=false
 Dockerfile linguist-detectable=true
 # *.cs linguist-detectable=true
 # *.php linguist-detectable=true
@@ -53,4 +50,4 @@ Dockerfile linguist-detectable=true
 *.html linguist-language=JavaScript
 
 ### Normalización de archivos de texto
-* text=auto
+#* text=auto
