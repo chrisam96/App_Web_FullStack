@@ -3,6 +3,9 @@ Aplicación web FullStack de aquitectura híbrida (MVC y REST) de administració
 
 Esta aplicación es autocontenida en un solo artefacto, es decir, en un solo .jar y configurada con una base de datos en H2 pero preparada para PosgreSQL y MySQL.
 
+
+#java #spring #spring-boot #h2 #posgresql #mysql #spring-data-jpa #spring-mvc #spring-rest-api #controller #ajax #javascript #js #controller #rest-controller #jwt #jwt-filter #dispatch-servlet #cookie #thymeleaf
+
 ## Requisitos previos
 Para su correcta ejecución de esta aplicación se debe tener con:
 - JDK o JRE del Java 17 instalado.
@@ -32,14 +35,46 @@ Más detalles en el documento "Instrucciones de ejecución" en la carpeta ``"Eje
 ## Arquitectura
 
 La aplicación al ser hibrída intregra 2 arquitecturas que esta compuestas por:
-- **MVC**
-    - _**Modelo**_: Esta subdividido en varias capas que manejan los endpoints de la API REST, servicio (lógica de negocio), datos y filtros
-    - _**Vista**_: Las vistas en HTML (que integran JS y CSS) se comunican con el back mediante AJAX y son gestionadas por Thymeleaf en el backend
-    - _**Controlador**_: Las rutas de navegación para las vistas se resuelven en UsuarioWebController y para los errores en PagsErrorController.java 
-- **REST**
-    El proveedor (y procesador) de datos es mediante UsuarioRESTController.java ofreciendo endpoints para el login, operaciones CRUD y filtros de información al estar intercambiando JSON (con el FrontEnd).
 
-Mediante ``DispatcherServlet`` de Spring Web centraliza las peticiones y las dirige a UsuarioWebController (vistas Thymeleaf) y UsuarioRESTController (datos JSON) además de pasar por los filtros de intercepción, autorización y de cadena de responsabilidades.
+- **MVC**
+    - _**Modelo**_: Esta subdividido en varias capas que manejan los endpoints de la _API REST_, servicio (lógica de negocio), datos y filtros
+    - _**Vista**_: Las vistas en HTML (que integran _JS_ y _CSS_) se comunican con el back mediante _AJAX_ y son gestionadas por Thymeleaf en el backend
+    - _**Controlador**_: Las rutas de navegación para las vistas se resuelven en _UsuarioWebController_ y para los errores en _PagsErrorController_.
+
+- **REST**
+    - El proveedor (y procesador) de datos es mediante _UsuarioRESTController_.java ofreciendo endpoints para el login, operaciones _CRUD_ y filtros de información al estar intercambiando _JSON_ (con el FrontEnd).
+
+Mediante ``DispatcherServlet`` de Spring Web centraliza las peticiones y las dirige a UsuarioWebController (vistas gestionadas por el motor de **_Thymeleaf_**) y UsuarioRESTController (datos **_JSON_**) además de pasar por los filtros de intercepción, autorización y de cadena de responsabilidades.
+
+## Tecnologías implementadas
+
+Backend
+- Java 17
+- Spring boot 3
+- Spring Data JPA
+- Spring MVC 
+- Thymeleaf  (Motor de plantillas web)
+- Spring Rest API  
+- Controller (Para el renderizado de las vistas)
+- REST-Controller (Para los endpoints)
+- JSON Web Token (JWT) 
+- Cookies
+- JWT Filter 
+
+FrontEnd
+- Javascript 
+- JQuery
+- Bootstrap 5
+- AJAX 
+
+Empaquetado
+- Docker (para empaquetar la app)
+
+Conexión a BD
+- PosgreSQL (configuración preparada)
+- MySQL (configuración preparada)
+- H2 
+
 
 ## Caracterisitcas
 
@@ -63,14 +98,14 @@ Para la construcción de la aplicación, esto permite hacer la app tanto **MVC**
 
 Con dichas tecnologías, en el backend se dividió las responsabilidades en:
 
-- **Controllers**: Siendo el puente de entrada de datos, donde **_UsuarioWebController_** se encargá de las vistas por renderizar, **_UsuarioRESTController_** se encargá del intercambio de datos estructurados (y su procesamiento) en formato JSON.
+- **Controllers**: Siendo el puente de entrada de datos, donde **_UsuarioWebController_** se encargá de las vistas por renderizar, **_UsuarioRESTController_** se encargá del intercambio de datos estructurados (y su procesamiento) en formato _JSON_.
 - **Capa de Servicio**: La interfaz **_UsuarioService_** y su implementación **_UsuarioServiceImpl_** aislan la lógica de negocio (validación de credenciales, fecha de vigencia, estatus, obtención del _JWT_ y su integración en una _Cookie_ y cifrado de la contraseña con _hash SHA-256_ + _Base64_, así como las llamadas correspondientes a la capa de Persisitencia).
-- **Persistencia**: Para las operaciones empleadas por el DAO, ejecutadas mediante Spring Data JPA, las clases **_UsuarioDAO_** / **_UsuarioDAOImpl_** encapsulan las operaciones de persistencia, siendo que esta última emplea _CriteriaBuilder_ (y entityManager para el Contexto de Persistencia[ _PersistenceContext_ ]) para consultas dinámicas.
+- **Persistencia**: Para las operaciones empleadas por el DAO, ejecutadas mediante Spring Data JPA, las clases **_UsuarioDAO_** / **_UsuarioDAOImpl_** encapsulan las operaciones de persistencia, siendo que esta última emplea _CriteriaBuilder_ (y _EntityManager_ para el Contexto de Persistencia[ _PersistenceContext_ ]) para consultas dinámicas.
 - **Entidad**: Es el ente que representa la tabla de la base de datos en el back
 - **DTO**: Transporta únicamente login y pass en las peticiones de autenticación sin acoplar ni exponer todos los campos de la entidad **_Usuario_**
 - **Filtro de Intercepción de las peticiones**: La clase **_JWTFilter_** se encarga de recibir las peticiones (del _DispatcherServlet_)
 - **Configuración CORS**: Este mecanismo de seguridad preparado para permitir o restringir peticiones HTTP de un servidor (o front) de otro dominio diferente esta programado para filtrar por _métodos HTTP, permitir la entrada y salida de ciertos Headers, permitir las credenciales mediante Cookies y permitir las peticiones ciertos origenes (IP + puerto autorizados)_.
-- **Generación de JWT y Cookies**: Mediante este filtro que se ejecuta por cada petición realizada al Backend, se verifica la autenticidad del JWT, su contenido y vigencia. El JWT esta empaquetado dentro de una Cookie programada para solo leerse mediante Http (HttpOnly) y solo permitirse enviar/recibirse si son del mismo dominio _(same-Site: Lax)_.
+- **Generación de JWT y Cookies**: Mediante este filtro que se ejecuta por cada petición realizada al Backend, se verifica la autenticidad del _JWT_, su contenido y vigencia. El _JWT_ esta empaquetado dentro de una Cookie programada para solo leerse mediante Http (_HttpOnly_) y solo permitirse enviar/recibirse si son del mismo dominio _(same-Site: Lax)_.
 - **Inyección de dependencias**: Usando las anotaciones que viven dentro del contenedor de Spring ( **_Spring Context_** ), se aprovechan las facilidades y preconfiguraciones que brindan cada una de ellas. Entre las amptaciones usadas están _@Autowired, @Service, @Repository, @Component, @Configuration y @Bean_.
 
 ## Creditos

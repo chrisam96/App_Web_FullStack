@@ -1,0 +1,56 @@
+/mvnw text eol=crlf
+*.cmd text eol=crlf
+
+
+# ==========================================
+# GITHUB LINGUIST CONFIGURATION
+# ==========================================
+
+###### EXCLUSIONES
+
+### Excluir dependencias externas
+# vendor/* linguist-vendored
+# node_modules/* linguist-vendored
+
+### Excluir archivos generados y compilados
+# dist/* linguist-generated
+# build/* linguist-generated
+# obj/* linguist-generated
+bin/* linguist-generated
+target/* linguist-generated
+*.jar linguist-generated
+
+### Excluir archivos de cobertura de pruebas
+# coverage/* linguist-generated
+
+###### INCLUSIONES
+
+### Documentación
+# docs/* linguist-documentation
+*.md linguist-documentation
+*.pdf linguist-documentation
+Ejecutable/* linguist-documentation
+App_Web_FullStack/imgs_readme/* linguist-documentation
+
+### Archivos de configuración
+*.properties linguist-detectable=true
+*.env linguist-detectable=true
+*.xml linguist-detectable=true
+*.yml linguist-detectable=true
+*.yaml linguist-detectable=true
+
+### Mantener detección automática de lenguajes
+*.js linguist-detectable=true
+*.java linguist-detectable=true
+*.sql linguist-detectable=true
+*.env linguist-detectable=true
+Dockerfile linguist-detectable=true
+# *.cs linguist-detectable=true
+# *.php linguist-detectable=true
+# *.py linguist-detectable=true
+
+## Forzar la clasificación de extensiones
+*.html linguist-language=JavaScript
+
+### Normalización de archivos de texto
+* text=auto
