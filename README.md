@@ -48,32 +48,36 @@ Mediante ``DispatcherServlet`` de Spring Web centraliza las peticiones y las dir
 
 ## Tecnologías implementadas
 
-Backend
+Backend:  
+
 - Java 17
 - Spring boot 3
 - Spring Data JPA
-- Spring MVC 
+- Spring MVC
 - Thymeleaf  (Motor de plantillas web)
 - Spring Rest API  
 - Controller (Para el renderizado de las vistas)
 - REST-Controller (Para los endpoints)
-- JSON Web Token (JWT) 
+- JSON Web Token (JWT)
 - Cookies
-- JWT Filter 
+- JWT Filter
 
-FrontEnd
-- Javascript 
+FrontEnd:  
+
+- Javascript
 - JQuery
 - Bootstrap 5
-- AJAX 
+- AJAX
 
-Empaquetado
+Empaquetado  
+
 - Docker (para empaquetar la app)
 
-Conexión a BD
+Conexión a BD  
+
 - PosgreSQL (configuración preparada)
 - MySQL (configuración preparada)
-- H2 
+- H2
 
 
 ## Caracterisitcas
@@ -83,6 +87,7 @@ La aplicación FullStack esta compuesta por FrontEnd y Backend las cuales integr
 ### FrontEnd
 
 Para la parte visual con la que interactúa el usuario elegí: 
+
 - **JavaScript Vanilla**: Para manejar la lógica e interactividad de las páginas web con un enfoque más purista sin tener que apegarse a un framework concreto. 
 - **Boostrap 5**: Para manejar el CSS de forma sencilla.
 - **JQuery**: Librería que permite simplificar las llamadas de métodos del Javascript e identificación de componentes HTML.
@@ -91,6 +96,7 @@ Para la parte visual con la que interactúa el usuario elegí:
 ### BackEnd
 
 Para el manejo de la lógica de negocio del lado del servidor se empleo:
+
 - **Java 17**
 - **Spring Boot 3**
 
